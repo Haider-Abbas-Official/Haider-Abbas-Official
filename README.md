@@ -24,16 +24,14 @@
 
 <img src="https://img.shields.io/badge/STATUS-LEARNING%20%2F%20BUILDING-555555?style=flat-square&labelColor=30363d&color=238636"/>
 
-<br/><br/>
-
 <code>Building tools. Exploring systems. Learning by doing.</code>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/Haider-Abbas-Official">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.hackthebox.com/">
+<a href="https://profile.hackthebox.com/profile/01a21362-5916-73f3-beb4-0d84182087e0?utm_medium=copy_url">
   <img src="https://img.shields.io/badge/HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
 </a>
 
@@ -43,7 +41,7 @@
 
 ## About Me
 
-I'm a **Cybersecurity student at Air University** focused on systems, endpoint security, and practical software development. I build desktop applications and networked tools, mainly with **C++/Qt**, while expanding my experience with Python, web technologies, and Linux.
+I'm a **Cybersecurity student at Air University** focused on offensive security, endpoint protection, systems analysis, and security engineering. My interests span **reverse engineering, vulnerability research, network security, and low-level programming**. I develop security-focused tools and system-level applications, primarily using **C++**, while exploring Python, Linux, and network technologies to better understand system vulnerabilities, attack surfaces, and defensive mechanisms.
 
 My primary interests include **systems programming, reverse engineering, Windows internals, network security, and security tooling**.
 
@@ -58,20 +56,6 @@ My primary interests include **systems programming, reverse engineering, Windows
 | [FlowDesk](https://github.com/Haider-Abbas-Official/FlowDesk) | `Python` `Qt` `JavaScript` | Desktop productivity workspace combining task management, encrypted notes and passwords, clipboard storage, and a customizable focus timer. |
 | [EchoRoom](https://github.com/Haider-Abbas-Official/EchoRoom) | `Node.js` `JavaScript` | LAN messaging platform with real-time chat, role-based accounts, private messaging, multiple themes, and JSON-based storage. |
 | Sentinel <sub>IN DEVELOPMENT</sub> | `Python` `FastAPI` `SQLite` | Planned Windows security monitoring platform with a central console, lightweight endpoint agents, event collection, and threat alerts. |
-
----
-
-## Cybersecurity Platforms
-
-### Hack The Box
-
-<div align="center">
-
-<a href="https://www.hackthebox.com/">
-  <img src="https://img.shields.io/badge/EXPLORE%20HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
-</a>
-
-</div>
 
 ---
 
