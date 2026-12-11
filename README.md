@@ -58,9 +58,8 @@ My primary interests include **systems programming, reverse engineering, Windows
 |:--|:--|:--|
 | [Phoenix Security](https://github.com/Haider-Abbas-Official/Phoenix) | `C++` `Qt` | Windows security suite featuring on-demand SHA-256 and heuristic scanning, quarantine, local vault storage, password management, junk cleanup, and DNS configuration. |
 | [Stratosphere](https://github.com/Haider-Abbas-Official/Stratosphere) | `C++` `Qt` `Node.js` | Self-hosted file server for devices on the same LAN, with browser-based file access, uploads, downloads, and resumable transfer functionality. |
-| [FlowDesk](https://github.com/Haider-Abbas-Official/FlowDesk) | `Python` `Qt` `JavaScript` | Desktop productivity workspace combining task management, encrypted notes and passwords, clipboard storage, and a customizable focus timer. |
-| [EchoRoom](https://github.com/Haider-Abbas-Official/EchoRoom) | `Node.js` `JavaScript` | LAN messaging platform with real-time chat, role-based accounts, private messaging, multiple themes, and JSON-based storage. |
-| Sentinel <sub>IN DEVELOPMENT</sub> | `Python` `FastAPI` `SQLite` | Planned Windows security monitoring platform with a central console, lightweight endpoint agents, event collection, and threat alerts. |
+| [DBX Studio](https://github.com/Haider-Abbas-Official/DBX-Studio) | `C++` `Qt` | Windows desktop database manager with a custom DBX format, SQLite, JSON, and CSV import, and labs for search, sorting, and algorithm benchmarking. |
+| [DreamOS](https://github.com/Haider-Abbas-Official/DreamOS) | `C` `NASM` `x86` | Educational 32-bit x86 operating system with an interactive shell, a RAM file system, and labs for bounded input and memory safety checks. |
 
 ---
 
