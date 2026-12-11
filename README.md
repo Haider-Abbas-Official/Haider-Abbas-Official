@@ -1,10 +1,12 @@
 <div align="center">
 
-<img width="100%" src="assets/profile-banner.png" alt="Night sky pixel-art terminal banner"/>
+<img width="100%" src="assets/system-online.gif" alt="Animated System Online circuit board with a Boot OK display"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASSEMBLY-25344A?style=for-the-badge" alt="Assembly"/>
+<img src="https://img.shields.io/badge/BASH-4C9E1C?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
 <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
@@ -34,6 +36,9 @@
 <a href="https://profile.hackthebox.com/profile/01a21362-5916-73f3-beb4-0d84182087e0?utm_medium=copy_url">
   <img src="https://img.shields.io/badge/HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
 </a>
+<a href="mailto:haiderabbas9official@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Haider Abbas"/>
+</a>
 
 </div>
 
@@ -41,7 +46,7 @@
 
 ## About Me
 
-I'm a **Cybersecurity student at Air University** focused on offensive security, endpoint protection, systems analysis, and security engineering. My interests span **reverse engineering, vulnerability research, network security, and low-level programming**. I develop security-focused tools and system-level applications, primarily using **C++**, while exploring Python, Linux, and network technologies to better understand system vulnerabilities, attack surfaces, and defensive mechanisms.
+I build apps for Windows security and quick file sharing. I’m interested in how computers and networks stay secure.
 
 My primary interests include **systems programming, reverse engineering, Windows internals, network security, and security tooling**.
 
