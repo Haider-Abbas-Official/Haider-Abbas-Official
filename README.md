@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/system-online.gif" alt="Animated System Online circuit board with a Boot OK display"/>
+<img width="100%" src="assets/system-online-gothic-terminal.gif" alt="Animated System Online banner with Gothic Haider Abbas lettering and a Boot OK circuit board"/>
 
 <br/>
 
