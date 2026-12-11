@@ -1,20 +1,84 @@
-![Haider Abbas · Cybersecurity student](profile-banner.svg)
+<div align="center">
 
-# Haider Abbas
+<img width="100%" src="assets/profile-banner.png" alt="Night sky pixel-art terminal banner"/>
 
-I’m a **cybersecurity student** building desktop and self-hosted tools. I use these projects to explore how endpoint security, local networks, and privacy work in practice.
+<br/>
 
-## Featured projects
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 
-| | |
-| --- | --- |
-| **[Phoenix Security](https://github.com/Haider-Abbas-Official/Phoenix)** | **[Stratosphere](https://github.com/Haider-Abbas-Official/Stratosphere)** |
-| Windows utilities for on-demand malware scanning, quarantine, local vault storage, and DNS configuration. | Self-hosted file sharing for devices on the same network, with a desktop host and browser interface. |
-| `C++` · `Qt` · `SQLite` | `C++` · `Qt` · `Node.js` |
-| [Explore Phoenix](https://github.com/Haider-Abbas-Official/Phoenix) · [Windows releases](https://github.com/Haider-Abbas-Official/Phoenix/releases) | [Explore Stratosphere](https://github.com/Haider-Abbas-Official/Stratosphere) · [Windows releases](https://github.com/Haider-Abbas-Official/Stratosphere/releases) |
+<br/>
 
-## Areas of interest
+<img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
-- **Endpoint security** · File signatures, quarantine, and how desktop tools expose security decisions.
-- **Local networks** · Self-hosted services and how devices communicate on a LAN.
-- **Privacy** · Local storage and keeping users in control of their files and credentials.
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%2F%20BUILDING-555555?style=flat-square&labelColor=30363d&color=238636"/>
+
+<br/><br/>
+
+<code>Building tools. Exploring systems. Learning by doing.</code>
+
+<br/><br/>
+
+<a href="https://github.com/Haider-Abbas-Official">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.hackthebox.com/">
+  <img src="https://img.shields.io/badge/HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+</a>
+
+</div>
+
+---
+
+## About Me
+
+I'm a **Cybersecurity student at Air University** focused on systems, endpoint security, and practical software development. I build desktop applications and networked tools, mainly with **C++/Qt**, while expanding my experience with Python, web technologies, and Linux.
+
+My primary interests include **systems programming, reverse engineering, Windows internals, network security, and security tooling**.
+
+---
+
+## Projects & Tooling
+
+| Project | Stack | Summary |
+|:--|:--|:--|
+| [Phoenix Security](https://github.com/Haider-Abbas-Official/Phoenix) | `C++` `Qt` | Windows security suite featuring on-demand SHA-256 and heuristic scanning, quarantine, local vault storage, password management, junk cleanup, and DNS configuration. |
+| [Stratosphere](https://github.com/Haider-Abbas-Official/Stratosphere) | `C++` `Qt` `Node.js` | Self-hosted file server for devices on the same LAN, with browser-based file access, uploads, downloads, and resumable transfer functionality. |
+| [FlowDesk](https://github.com/Haider-Abbas-Official/FlowDesk) | `Python` `Qt` `JavaScript` | Desktop productivity workspace combining task management, encrypted notes and passwords, clipboard storage, and a customizable focus timer. |
+| [EchoRoom](https://github.com/Haider-Abbas-Official/EchoRoom) | `Node.js` `JavaScript` | LAN messaging platform with real-time chat, role-based accounts, private messaging, multiple themes, and JSON-based storage. |
+| Sentinel <sub>IN DEVELOPMENT</sub> | `Python` `FastAPI` `SQLite` | Planned Windows security monitoring platform with a central console, lightweight endpoint agents, event collection, and threat alerts. |
+
+---
+
+## Cybersecurity Platforms
+
+### Hack The Box
+
+<div align="center">
+
+<a href="https://www.hackthebox.com/">
+  <img src="https://img.shields.io/badge/EXPLORE%20HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+</a>
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Haider-Abbas-Official/Haider-Abbas-Official/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" width="100%"/>
+
+</div>
